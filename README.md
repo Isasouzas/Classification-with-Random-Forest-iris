@@ -1,24 +1,24 @@
 🌸 Iris Flower Classification using Random Forest
-Este projeto utiliza algoritmos de Aprendizado Supervisionado para classificar flores da base de dados Iris, uma das mais clássicas em ciência de dados. O objetivo é prever a espécie da flor (Setosa, Versicolor ou Virginica) com base em características morfológicas como comprimento e largura de pétalas e sépalas.
+This project uses supervised learning algorithms to classify flowers from the Iris dataset, one of the most classic datasets in data science. The goal is to predict the flower species (Setosa, Versicolor, or Virginica) based on morphological features such as petal and sepal length and width.
 
-📌 Descrição do Projeto
-Tipo de problema: Classificação
-Algoritmo utilizado: Random Forest Classifier
-Ferramentas: Python, Pandas, Seaborn, Scikit-learn, Matplotlib
-Base de dados: iris (disponível diretamente na biblioteca seaborn)
+📌 Project Description
+Problem type: Classification
+Algorithm: Random Forest Classifier
+Tools: Python, Pandas, Seaborn, Scikit-learn, Matplotlib
+Dataset: `iris` (available directly through the seaborn library)
 
-🔍 Etapas do Projeto
-1. Importação das bibliotecas (pandas, numpy, matplotlib, seaborn, scikit-learn)
-2. Análise Exploratória (EDA)
-3. Pré-processamento dos dados
-4. Treinamento do modelo
-5. 📈 Avaliação do desempenho
- 
-🧠 Por que Random Forest?
-O Random Forest foi escolhido por:
-- Lidar bem com datasets pequenos e médios
-- Ser robusto contra overfitting
-- Trabalhar eficientemente com variáveis numéricas
+🔍 Project Steps
+1. Importing libraries (pandas, numpy, matplotlib, seaborn, scikit-learn)
+2. Exploratory Data Analysis (EDA)
+3. Data preprocessing
+4. Model training
+5. 📈 Performance evaluation
 
-📝 Principais Resultados
-Acurácia geral razoável: Boa Classificação para espécie Setosa, entretanti pequenas confusões entre Versicolor e Virginica, devido à similaridade entre suas características
+🧠 Why Random Forest?
+Random Forest was chosen because it:
+- Handles small and medium-sized datasets well
+- Is robust against overfitting
+- Works efficiently with numerical variables
+
+📝 Key Results
+Reasonable overall accuracy: good classification of the Setosa species, but some confusion between Versicolor and Virginica due to the similarity of their features.
